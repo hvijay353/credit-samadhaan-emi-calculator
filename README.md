@@ -1,16 +1,54 @@
-# React + Vite
+# Loan EMI Calculator
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A responsive Loan EMI Calculator built using React and Vite.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Calculate monthly loan EMI.
+- Calculate total interest payable.
+- Calculate total repayment amount.
+- Real-time EMI calculation.
+- Input validation for loan amount,
+  interest rate and tenure.
+- Handles zero-interest loans.
+- Indian currency formatting.
+- Responsive user interface.
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React.js
+- JavaScript
+- CSS
+- Vite
 
-## Expanding the Oxlint configuration
+## EMI Formula
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+EMI = [P × R × (1+R)^N] / [(1+R)^N - 1]
+
+Where:
+
+- P = Principal loan amount
+- R = Monthly interest rate
+- N = Number of monthly instalments
+
+## Installation
+
+Clone the repository:
+
+git clone [https://github.com/hvijay353/credit-samadhaan-emi-calculator]
+
+Navigate to the project folder:
+
+cd credit-samadhaan-emi-calculator
+
+Install dependencies:
+
+npm install
+
+Start the development server:
+
+npm run dev
+
+## Author
+
+Harshit Vijayvergiya
