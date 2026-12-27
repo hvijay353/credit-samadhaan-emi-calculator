@@ -1,0 +1,224 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f3f6fb;
+}
+
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 16px;
+}
+
+.calculator-card {
+  width: 100%;
+  max-width: 480px;
+  background: white;
+  padding: 32px;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+}
+
+h1 {
+  color: #173b65;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  color: #777;
+  margin-bottom: 30px;
+}
+
+.input-group {
+  margin-bottom: 20px;
+}
+
+.input-group label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #d5dce5;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.input-group input:focus {
+  outline: none;
+  border-color: #2463a6;
+}
+
+.result-section {
+  background: #edf4fc;
+  padding: 20px;
+  border-radius: 12px;
+  margin-top: 28px;
+}
+
+.result-section h2 {
+  font-size: 17px;
+  color: #555;
+}
+
+.result-section h1 {
+  color: #147a52;
+  font-size: 30px;
+  margin: 12px 0 22px;
+}
+
+.result-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 16px;
+  font-size: 14px;
+}
+
+.result-row span {
+  color: #666;
+}
+
+.result-row strong {
+  color: #173b65;
+}
+
+.footer {
+  text-align: center;
+  color: #999;
+  font-size: 12px;
+  margin-top: 28px;
+}
+
+/* Hide the error message by default */
+.error {
+  display: none;
+  color: #dc2626;
+  font-size: 13px;
+  margin-top: 6px;
+  margin-bottom: 0;
+}
+
+/* Highlight input ONLY when it is not empty AND invalid */
+.input-group input:not(:placeholder-shown):invalid {
+  border-color: #dc2626;
+  box-shadow: 0 0 0 2px rgba(220, 38, 38, 0.15);
+}
+
+/* Keep the red border even while focused if the input is wrong */
+.input-group input:not(:placeholder-shown):invalid:focus {
+  border-color: #dc2626;
+  box-shadow: 0 0 0 2px rgba(220, 38, 38, 0.2);
+}
+
+/* Show the error message right after the invalid, non-empty input */
+.input-group input:not(:placeholder-shown):invalid ~ .error {
+  display: block;
+}
+
+.input-group input:invalid {
+  box-shadow: none;
+}
+
+.result-section {
+  transition: all 0.2s ease;
+}
+
+.result-row strong {
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+/* Better typography */
+.calculator-card {
+  border: 1px solid #e8edf3;
+}
+
+.calculator-card > h1 {
+  font-size: 27px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+/* Better input appearance */
+.input-group input {
+  background: #fff;
+  color: #173b65;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.input-group input:hover {
+  border-color: #8ba9c9;
+}
+
+/* Result section improvements */
+.result-section {
+  border: 1px solid #dce8f5;
+}
+
+.result-section h1 {
+  font-size: 32px;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.result-row {
+  padding-bottom: 10px;
+  border-bottom: 1px solid #dce5ef;
+}
+
+.result-row:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+/* Mobile responsive design */
+@media (max-width: 600px) {
+  .app-container {
+    padding: 16px 12px;
+    align-items: flex-start;
+  }
+
+  .calculator-card {
+    padding: 22px 18px;
+    border-radius: 12px;
+  }
+
+  .calculator-card > h1 {
+    font-size: 23px;
+  }
+
+  .result-section {
+    padding: 16px;
+  }
+
+  .result-section h1 {
+    font-size: 26px;
+  }
+
+  .result-row {
+    font-size: 13px;
+  }
+}
+
+/* Small screen adjustments */
+@media (max-width: 360px) {
+  .result-row {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .result-row strong {
+    text-align: left;
+  }
+}
